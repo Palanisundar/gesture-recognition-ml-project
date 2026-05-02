@@ -1,49 +1,22 @@
 # Gesture Recognition ML Project
-
-## Project Overview
-
-This project aims to create a simple gesture recognition system using Python and Machine Learning. The system will recognize hand gestures through a camera feed and print the corresponding comic character that uses this gesture.
+## Introduction
+This project uses machine learning to recognize hand gestures through a camera feed and perform basic calculations like addition, subtraction, multiplication, and division.
 
 ## Prerequisites
-
-* Python 3.x
-* OpenCV
-* NumPy
-* TensorFlow
-* MediaPipe
-* scikit-learn
+* Python 3.8+
+* OpenCV 4.5+
+* Mediapipe 0.8+
+* NumPy 1.20+
+* Scikit-learn 1.0+
 
 ## Installation
+To install the required libraries, run the `prerequisites.py` script.
 
-1. Clone this repository: `git clone https://github.com/your-username/gesture-recognition-ml-project.git`
-2. Run the prerequisites script: `python prerequisites.py`
-
-## Data Collection
-
-* Run the data collection script: `python data_collection.py`
-
-## Model Training
-
-* Run the model training script: `python train_model.py`
-
-## Gesture Recognition
-
-* Run the main script: `python main.py`
-
-## Comic Characters
-
-The following comic characters are currently supported:
-
-* Spiderman
-* Iron Man
-* Wolverine
-* Superman
-* [Add more characters here]
+## Usage
+To run the project, execute the `gesture_recognition.py` script.
 
 ## Contributing
-
 Contributions are welcome! Please submit a pull request with your changes.
 
 ## License
-
-This project is licensed under the [MIT License](https://opensource.org/licenses/MIT).
+This project is licensed under the MIT License.
